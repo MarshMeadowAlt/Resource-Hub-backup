@@ -13,7 +13,7 @@ Pentesting tools, learning resources, labs, CTFs, and defensive security.
 ## Labs & training platforms
 - Hack The Box — https://www.hackthebox.com/
 - TryHackMe — https://tryhackme.com/
-- PortSwigger Web Security Academy — https://portswigger.net/web-security
+- PortSwigger Web Security Academy — https://portswigger.net/web-security ❌
 - OverTheWire — https://overthewire.org/wargames/
 - PicoCTF — https://picoctf.org/
 - CyberDefenders (practice ranges) — https://cyberdefenders.org/
@@ -30,7 +30,7 @@ Pentesting tools, learning resources, labs, CTFs, and defensive security.
 - Nmap GitHub — https://github.com/nmap/nmap
 - Wireshark — https://www.wireshark.org/
 - Wireshark GitHub — https://github.com/wireshark
-- Burp Suite (community edition) — https://portswigger.net/burp/communitydownload
+- Burp Suite (community edition) — https://portswigger.net/burp/communitydownload ❌
 - Metasploit — https://www.metasploit.com/
 - Metasploit GitHub — https://github.com/rapid7/metasploit-framework
 - Nikto (web server scanner) — https://cirt.net/Nikto2
@@ -76,7 +76,7 @@ Pentesting tools, learning resources, labs, CTFs, and defensive security.
 - CVE Program — https://cve.mitre.org/
 
 ## “Awesome” lists (browse more tools/resources)
-- awesome-cybersecurity — https://github.com/enaqx/awesome-cybersecurity
+- awesome-cybersecurity — https://github.com/enaqx/awesome-cybersecurity ❌
 - awesome-pentest — https://github.com/enaqx/awesome-pentest
 
 ## Contributing

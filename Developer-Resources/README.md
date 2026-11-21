@@ -76,7 +76,7 @@ APIs, icons, fonts, UI kits, CSS libraries, hosting, and databases.
 - Railway — https://railway.app/
 - Render — https://render.com/
 - Fly.io — https://fly.io/
-- Fly.io GitHub — https://github.com/fly-apps/flyctl
+- Fly.io GitHub — https://github.com/fly-apps/flyctl ❌
 
 ## Databases
 - PostgreSQL — https://www.postgresql.org/

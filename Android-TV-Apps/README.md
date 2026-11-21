@@ -19,7 +19,7 @@ Apps you should have for (and with) your Android TV, plus handy resources.
    F-Droid: https://f-droid.org/packages/com.tasomaniac.openwith.floss
 
 5. **Dashboard** — for sideloaded apps, recents, etc.  
-   Google Play: https://play.google.com/store/apps/details?id=com.samabox.dashboard&hl=en_US&gl=US  
+   Google Play: https://play.google.com/store/apps/details?id=com.samabox.dashboard&hl=en_US&gl=US ❌  
    GitHub (Unofficial repo): https://github.com/MarshMeadow/Unofficial-Dashboard-Repo
 
 6. **Send files to TV**  
@@ -30,7 +30,7 @@ Apps you should have for (and with) your Android TV, plus handy resources.
    Website: https://www.simplemobiletools.com  
    Google Play: https://play.google.com/store/apps/details?id=com.simplemobiletools.gallery.pro&hl=en_US&gl=US  
    GitHub: https://github.com/SimpleMobileTools/Simple-File-Manager  
-   F-Droid: https://f-droid.org/en/packages/com.simplemobiletools.filemanager.pro
+   F-Droid: https://f-droid.org/en/packages/com.simplemobiletools.filemanager.pro ❌
 
 8. **FX File Explorer**  
    Google Play: https://play.google.com/store/apps/details?id=nextapp.fx&gl=US
@@ -44,23 +44,23 @@ Apps you should have for (and with) your Android TV, plus handy resources.
 
 11. **ViMusic**  
    GitHub: https://github.com/vfsfitvnm/ViMusic  
-   F-Droid: https://f-droid.org/en/packages/it.vfsfitvnm.vimusic
+   F-Droid: https://f-droid.org/en/packages/it.vfsfitvnm.vimusic ❌
 
 ## Extras (recommended)
 
 12. **Just (Player) / Videos**  
-   GitHub: https://github.com/Justapp2000/JustVideo  
-   Website: https://juststreamit.github.io/JustVideo/
+   GitHub: https://github.com/Justapp2000/JustVideo ❌  
+   Website: https://juststreamit.github.io/JustVideo/ ❌
 
 13. **Sideload Launcher (tv)**  
-   GitHub: https://github.com/lagunov/ATV-Sideload-Launcher
+   GitHub: https://github.com/lagunov/ATV-Sideload-Launcher ❌
 
 14. **Nova Video Player**  
    GitHub: https://github.com/nova-video-player/nova  
    Website: https://www.novavideo.com/
 
 15. **Aerial (screensaver)**  
-   GitHub: https://github.com/aerial-works/aerial  
+   GitHub: https://github.com/aerial-works/aerial ❌  
    Website: https://aerial.works/
 
 ## Resources for Android TV (helpful sites)

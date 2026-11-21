@@ -12,7 +12,7 @@ Links are grouped by type, and entries marked as **[PAID]** are subscription/pai
 
 ## Courses & Guides
 
-- **[FREE]** Kaggle Learn — https://www.kaggle.com/learn
+- **[FREE]** Kaggle Learn — https://www.kaggle.com/learn ❌
 - **[FREE]** YouTube: 3Blue1Brown — https://www.youtube.com/@3blue1brown
 - **[FREE]** YouTube: sentdex (ML basics) — https://www.youtube.com/@sentdex
 - **[FREE]** Stanford CS231n (materials—varies by access) — https://cs231n.stanford.edu/
@@ -53,7 +53,7 @@ Links are grouped by type, and entries marked as **[PAID]** are subscription/pai
 ## Datasets & Benchmarks
 
 - **[FREE]** Hugging Face Datasets — https://huggingface.co/datasets
-- **[FREE]** Kaggle Datasets — https://www.kaggle.com/datasets
+- **[FREE]** Kaggle Datasets — https://www.kaggle.com/datasets ❌
 - **[FREE]** OpenML — https://www.openml.org/
 
 ## Prompting / Best Practices (Free)

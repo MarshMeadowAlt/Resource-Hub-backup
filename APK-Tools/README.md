@@ -59,7 +59,7 @@ App Manager supports installing APK, APKS, APKM, and XAPK packages in addition t
 | Android Platform Tools         | [https://developer.android.com/tools/releases/platform-tools](https://developer.android.com/tools/releases/platform-tools)                                                                 |
 | Scrcpy                         | [https://github.com/Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)                                                                                                               |
 | ADB AppControl                 | [https://adbappcontrol.com/](https://adbappcontrol.com/)                                                                                                                                   |
-| QtADB                          | [https://github.com/Quamotion/qtadb](https://github.com/Quamotion/qtadb)                                                                                                                   |
+| QtADB                          | [https://github.com/Quamotion/qtadb](https://github.com/Quamotion/qtadb) ❌                                                                                                                   |
 | Universal Android Debloater NG | [https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) |
 | adb-enhanced                   | [https://github.com/ashishb/adb-enhanced](https://github.com/ashishb/adb-enhanced)                                                                                                         |
 | adbfs-rootless                 | [https://github.com/spion/adbfs-rootless](https://github.com/spion/adbfs-rootless)                                                                                                         |
@@ -151,7 +151,7 @@ App Manager supports installing APK, APKS, APKM, and XAPK packages in addition t
 # 📖 Documentation & Learning
 
 * [https://developer.android.com/](https://developer.android.com/)
-* [https://apktool.org/wiki/](https://apktool.org/wiki/)
+* [https://apktool.org/wiki/](https://apktool.org/wiki/) ❌
 * [https://developer.android.com/tools/adb](https://developer.android.com/tools/adb)
 * [https://source.android.com/](https://source.android.com/)
 * [https://developer.android.com/studio/command-line](https://developer.android.com/studio/command-line)
@@ -163,7 +163,7 @@ App Manager supports installing APK, APKS, APKM, and XAPK packages in addition t
 # ⭐ Awesome Lists
 
 * [https://github.com/JStumpp/awesome-android](https://github.com/JStumpp/awesome-android)
-* [https://github.com/androiddevnotes/awesome-android-learning](https://github.com/androiddevnotes/awesome-android-learning)
+* [https://github.com/androiddevnotes/awesome-android-learning](https://github.com/androiddevnotes/awesome-android-learning) ❌
 * [https://github.com/wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui)
 * [https://github.com/KotlinBy/awesome-kotlin](https://github.com/KotlinBy/awesome-kotlin)
 * [https://github.com/vinta/awesome-python](https://github.com/vinta/awesome-python)

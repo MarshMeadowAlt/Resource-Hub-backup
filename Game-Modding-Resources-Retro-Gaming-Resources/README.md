@@ -42,7 +42,7 @@ Steam Workshop, Nexus Mods, mod managers, game engines, plus emulators, ROM mana
 - EmulationStation (frontends) — https://emulationstation.org/
 
 ### ROM managers
-- RomManager — https://www.romcenter.com/romman.php
+- RomManager — https://www.romcenter.com/romman.php ❌
 - CLRMamePro — https://www.clrmamepro.net/
 - ROMVault (media/cataloging; varies) — https://www.romvault.com/
 

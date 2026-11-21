@@ -36,7 +36,7 @@ https://mihon.app
 
 Documentation
 
-https://mihon.app/docs/
+https://mihon.app/docs/ ❌
 
 ---
 
@@ -48,23 +48,23 @@ https://aniyomi.org/
 
 Documentation
 
-https://aniyomi.org/docs/
+https://aniyomi.org/docs/ ❌
 
 Getting Started
 
-https://aniyomi.org/docs/guides/getting-started
+https://aniyomi.org/docs/guides/getting-started ❌
 
 Extensions FAQ
 
-https://aniyomi.org/docs/faq/browse/extensions
+https://aniyomi.org/docs/faq/browse/extensions ❌
 
 Shizuku Guide
 
-https://aniyomi.org/docs/guides/shizuku
+https://aniyomi.org/docs/guides/shizuku ❌
 
 Backups Guide
 
-https://aniyomi.org/docs/guides/backups
+https://aniyomi.org/docs/guides/backups ❌
 
 ---
 
@@ -160,7 +160,7 @@ https://cloudstreamrepo.com/guide.html
 
 Getting started
 
-https://mihon.app/docs/
+https://mihon.app/docs/ ❌
 
 ---
 
@@ -168,11 +168,11 @@ https://mihon.app/docs/
 
 Getting Started
 
-https://aniyomi.org/docs/guides/getting-started
+https://aniyomi.org/docs/guides/getting-started ❌
 
 Extensions FAQ
 
-https://aniyomi.org/docs/faq/browse/extensions
+https://aniyomi.org/docs/faq/browse/extensions ❌
 
 ---
 

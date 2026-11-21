@@ -8,7 +8,7 @@ A curated list of privacy, security, and digital hygiene resources—documentati
 - Privacy Guides (practical checklists) — https://privacyguides.org/
 - The Surveillance Self-Defense Guide (archived but useful) — https://ssd.eff.org/
 - Security in a Box (privacy + security training materials) — https://securityinabox.org/
-- Practical Internet Privacy (general) — https://ssd.eff.org/en/module
+- Practical Internet Privacy (general) — https://ssd.eff.org/en/module ❌
 
 ## Threat modeling & system design
 
@@ -49,7 +49,7 @@ A curated list of privacy, security, and digital hygiene resources—documentati
 - Proton Mail GitHub (client/server projects vary) — https://github.com/protonmail
 - Tuta — https://tuta.com/
 - Mail-in-a-Box — https://mailinabox.email/
-- Mail-in-a-Box GitHub — https://github.com/mailinabox/mailinabox
+- Mail-in-a-Box GitHub — https://github.com/mailinabox/mailinabox ❌
 - Signal — https://signal.org/
 - Signal GitHub — https://github.com/signalapp
 - Matrix project (decentralized chat) — https://matrix.org/

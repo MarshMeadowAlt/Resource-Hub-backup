@@ -77,7 +77,7 @@ Useful websites for students, developers, creators, downloads, tools, converters
 
 - Awesome lists (general) — https://github.com/sindresorhus/awesome
 - Awesome Web Dev — https://github.com/enaqx/awesome-react
-- Awesome Open Source — https://github.com/collections/awesome-open-source
+- Awesome Open Source — https://github.com/collections/awesome-open-source ❌
 
 ## Contributing
 

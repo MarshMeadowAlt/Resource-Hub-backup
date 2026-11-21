@@ -12,16 +12,16 @@ Hundreds of open-source games organized by genre.
 
 ## Platformers
 - SuperTux — https://supertux.github.io/ — https://github.com/supertux/supertux
-- SuperTuxKart — https://supertuxkart.com/ — https://github.com/supertuxkart/supertuxkart
+- SuperTuxKart — https://supertuxkart.com/ — https://github.com/supertuxkart/supertuxkart ❌
 
 ## Action / Beat-em-up
 - OpenRA — https://www.openra.net/ — https://github.com/OpenRA/OpenRA
-- OpenLara (TR-like fan project; check license) — https://github.com/blackjack32/openlara
+- OpenLara (TR-like fan project; check license) — https://github.com/blackjack32/openlara ❌
 
 ## Roguelikes / Roguelites
 - NetHack — https://www.nethack.org/ — https://www.nethack.org/
-- ADOM (historical openness varies; check license) — https://adom.de/ — https://github.com/adom-dev/adom-dev
-- Brogue — https://github.com/brogue/brogue
+- ADOM (historical openness varies; check license) — https://adom.de/ — https://github.com/adom-dev/adom-dev ❌
+- Brogue — https://github.com/brogue/brogue ❌
 
 ## Strategy (RTS / tactics)
 - OpenRA — https://www.openra.net/ — https://github.com/OpenRA/OpenRA
@@ -35,12 +35,12 @@ Hundreds of open-source games organized by genre.
 - Lix (open source project; search if you want a specific repo) — https://github.com/
 
 ## Racing
-- SuperTuxKart — https://supertuxkart.com/ — https://github.com/supertuxkart/supertuxkart
+- SuperTuxKart — https://supertuxkart.com/ — https://github.com/supertuxkart/supertuxkart ❌
 - Trackmania-style open projects (search via GitHub topic) — https://github.com/topics/racing-game
 
 ## Shooters
-- The Dark Mod — https://www.thedarkmod.com/ — https://github.com/cyberlogicinc/TheDarkMod
-- Sauerbraten — https://sauerbraten.org/ — https://github.com/d-schmidt/sauerbraten
+- The Dark Mod — https://www.thedarkmod.com/ — https://github.com/cyberlogicinc/TheDarkMod ❌
+- Sauerbraten — https://sauerbraten.org/ — https://github.com/d-schmidt/sauerbraten ❌
 
 ## Sandbox / Creative
 - Teeworlds — https://www.teeworlds.com/ — https://github.com/teeworlds/teeworlds

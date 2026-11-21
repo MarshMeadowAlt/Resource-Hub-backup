@@ -58,7 +58,7 @@ Learn Python, Rust, Go, C#, Java, C++, JavaScript, Kotlin, and more.
 ## JavaScript / TypeScript
 - MDN Web Docs — https://developer.mozilla.org/
 - JavaScript.info — https://javascript.info/
-- TypeScript Handbook — https://www.typescriptlang.org/docs/handbook/overview.html
+- TypeScript Handbook — https://www.typescriptlang.org/docs/handbook/overview.html ❌
 - TypeScript Playground — https://www.typescriptlang.org/play
 - React docs — https://react.dev/
 - Vite — https://vitejs.dev/
@@ -87,7 +87,7 @@ Learn Python, Rust, Go, C#, Java, C++, JavaScript, Kotlin, and more.
 
 ## Build projects (project-based learning)
 - freeCodeCamp Projects — https://www.freecodecamp.org/news/tag/projects/
-- The Odin Project — https://www.theodinproject.com/courses
+- The Odin Project — https://www.theodinproject.com/courses ❌
 - GitHub Explore — https://github.com/explore
 
 ## Contributing

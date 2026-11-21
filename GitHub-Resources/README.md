@@ -43,7 +43,7 @@ GitHub tips, Actions, Pages, Markdown, profile READMEs, badges, and templates.
 
 ## Code snippets & examples (searchable references)
 - GitHub Awesome lists — https://github.com/sindresorhus/awesome
-- GitHub Community Health files (templates idea) — https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-community-health-files
+- GitHub Community Health files (templates idea) — https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-community-health-files ❌
 
 ## Community & best practices
 - GitHub Community Forum — https://github.com/orgs/community/discussions

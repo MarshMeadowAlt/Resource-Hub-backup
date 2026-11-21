@@ -18,7 +18,7 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 
 ### Open Source Streaming
 - **Stremio** - Modern media center with addon support | [Website](https://www.stremio.com)
-- **Cloudstream** - Android streaming app with extension support | [GitHub](https://github.com/Cloudstream-App/Cloudstream)
+- **Cloudstream** - Android streaming app with extension support | [GitHub](https://github.com/Cloudstream-App/Cloudstream) ❌
 - **Re-Cloudstream** - Fork of Cloudstream with additional features | [GitHub](https://github.com/recloudstream/cloudstream)
 - **Kodi** - Full-featured media center with add-ons | [Website](https://kodi.tv) | [GitHub](https://github.com/xbmc/xbmc)
 - **Jellyfin** - Self-hosted media server client | [Website](https://jellyfin.org) | [GitHub](https://github.com/jellyfin/jellyfin)
@@ -30,8 +30,8 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 - **LibreTube** - Privacy-focused YouTube client | [GitHub](https://github.com/libre-tube/LibreTube)
 - **Piped** - Privacy-friendly YouTube frontend | [GitHub](https://github.com/TeamPiped/Piped)
 - **SkyTube** - Open source YouTube client | [GitHub](https://github.com/ram-on/SkyTube)
-- **YouPlay** - YouTube player | [GitHub](https://github.com/you-apps/YouPlay)
-- **YouPlayer** - Media player with YouTube support | [GitHub](https://github.com/you-apps/YouPlayer)
+- **YouPlay** - YouTube player | [GitHub](https://github.com/you-apps/YouPlay) ❌
+- **YouPlayer** - Media player with YouTube support | [GitHub](https://github.com/you-apps/YouPlayer) ❌ ❌
 
 ---
 
@@ -40,23 +40,23 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 ### Multi-platform
 - **Aniyomi** - Anime and manga reader (Tachiyomi fork) | [GitHub](https://github.com/aniyomiorg/aniyomi)
 - **Aniyomi Extensions** - Extension repository for Aniyomi | [GitHub](https://github.com/aniyomiorg/aniyomi-extensions)
-- **Mihon** - Manga reader app | [GitHub](https://github.com/ReDactedX/Mihon)
-- **Mangayomi** - Manga reader app | [GitHub](https://github.com/ReDactedX/Mangayomi)
-- **AnymeX** - Anime streaming app | [GitHub](https://github.com/ReDactedX/AnymeX)
-- **Seanime** - Anime streaming app | [GitHub](https://github.com/ReDactedX/Seanime)
+- **Mihon** - Manga reader app | [GitHub](https://github.com/ReDactedX/Mihon) ❌
+- **Mangayomi** - Manga reader app | [GitHub](https://github.com/ReDactedX/Mangayomi) ❌
+- **AnymeX** - Anime streaming app | [GitHub](https://github.com/ReDactedX/AnymeX) ❌
+- **Seanime** - Anime streaming app | [GitHub](https://github.com/ReDactedX/Seanime) ❌
 
 ### Manga Readers
-- **Yokai** - Manga reader | [GitHub](https://github.com/ReDactedX/Yokai)
-- **Shiru** - Manga reader | [GitHub](https://github.com/ReDactedX/Shiru)
-- **Tachidesk** - Self-hosted manga server | [GitHub](https://github.com/ReDactedX/Tachidesk)
-- **Houdoku** - Desktop manga reader | [GitHub](https://github.com/ReDactedX/Houdoku)
-- **FMD2** - Manga downloader | [GitHub](https://github.com/ReDactedX/FMD2)
+- **Yokai** - Manga reader | [GitHub](https://github.com/ReDactedX/Yokai) ❌
+- **Shiru** - Manga reader | [GitHub](https://github.com/ReDactedX/Shiru) ❌
+- **Tachidesk** - Self-hosted manga server | [GitHub](https://github.com/ReDactedX/Tachidesk) ❌
+- **Houdoku** - Desktop manga reader | [GitHub](https://github.com/ReDactedX/Houdoku) ❌
+- **FMD2** - Manga downloader | [GitHub](https://github.com/ReDactedX/FMD2) ❌
 - **Hakuneko** - Anime and manga downloader | [Website](https://www.hakuneko.net)
 
 ### Novel Readers
-- **QuickNovel** - Light novel reader | [GitHub](https://github.com/ReDactedX/QuickNovel)
-- **Tsundoku** - Novel reader | [GitHub](https://github.com/ReDactedX/Tsundoku)
-- **LnCrawler** - Light novel crawler | [GitHub](https://github.com/ReDactedX/LnCrawler)
+- **QuickNovel** - Light novel reader | [GitHub](https://github.com/ReDactedX/QuickNovel) ❌
+- **Tsundoku** - Novel reader | [GitHub](https://github.com/ReDactedX/Tsundoku) ❌
+- **LnCrawler** - Light novel crawler | [GitHub](https://github.com/ReDactedX/LnCrawler) ❌
 
 ---
 
@@ -70,11 +70,11 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 - **IINA** - Modern media player (macOS) | [Website](https://iina.io) | [GitHub](https://github.com/iina/iina)
 
 ### IPTV Players
-- **Xtream Player** - IPTV player | [GitHub](https://github.com/ReDactedX/Xtream-Player)
-- **Xtream Downloader** - IPTV downloader | [GitHub](https://github.com/ReDactedX/Xtream-Downloader)
-- **Xtream Extractor** - IPTV stream extractor | [GitHub](https://github.com/ReDactedX/Xtream-Extractor)
-- **Xtream Converter** - IPTV converter | [GitHub](https://github.com/ReDactedX/Xtream-Converter)
-- **Xtream Manager** - IPTV management tool | [GitHub](https://github.com/ReDactedX/Xtream-Manager)
+- **Xtream Player** - IPTV player | [GitHub](https://github.com/ReDactedX/Xtream-Player) ❌
+- **Xtream Downloader** - IPTV downloader | [GitHub](https://github.com/ReDactedX/Xtream-Downloader) ❌
+- **Xtream Extractor** - IPTV stream extractor | [GitHub](https://github.com/ReDactedX/Xtream-Extractor) ❌
+- **Xtream Converter** - IPTV converter | [GitHub](https://github.com/ReDactedX/Xtream-Converter) ❌
+- **Xtream Manager** - IPTV management tool | [GitHub](https://github.com/ReDactedX/Xtream-Manager) ❌
 
 ### Sync Tools
 - **Syncplay** - Synchronize media playback | [GitHub](https://github.com/Syncplay/syncplay)
@@ -110,13 +110,13 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 
 ### Root Tools
 - **Magisk** - Systemless root solution | [GitHub](https://github.com/topjohnwu/Magisk)
-- **KernelSU** - Root solution for newer Android versions | [GitHub](https://github.com/weishu/kernelsu)
+- **KernelSU** - Root solution for newer Android versions | [GitHub](https://github.com/weishu/kernelsu) ❌
 - **SuperSU** - Root management tool | [Website](https://supersu.com)
 
 ### Theming
 - **Substratum** - Theme engine | [GitHub](https://github.com/substratum/substratum)
 - **Themer** - Theme customization | [Website](https://themerapp.com)
-- **AndroXplorer** - File manager with theming | [GitHub](https://github.com/AndroXplorer/AndroXplorer)
+- **AndroXplorer** - File manager with theming | [GitHub](https://github.com/AndroXplorer/AndroXplorer) ❌
 
 ### Modules
 - **LSPosed** - Framework for Xposed modules | [GitHub](https://github.com/LSPosed/LSPosed)
@@ -145,7 +145,7 @@ A comprehensive collection of Android tools, apps, and resources for streaming, 
 - **uBlock Origin** - Ad blocker | [GitHub](https://github.com/gorhill/uBlock)
 - **Blokada** - System-wide ad blocker | [Website](https://blokada.org) | [GitHub](https://github.com/blokadaorg/blokada)
 - **NetGuard** - Firewall without root | [Website](https://netguard.me) | [GitHub](https://github.com/M66B/NetGuard)
-- **Orbot** - Tor for Android | [Website](https://guardianproject.info/apps/orbot) | [GitHub](https://github.com/guardianproject/orbot)
+- **Orbot** - Tor for Android | [Website](https://guardianproject.info/apps/orbot) ❌ | [GitHub](https://github.com/guardianproject/orbot)
 
 ---
 

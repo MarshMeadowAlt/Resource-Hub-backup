@@ -27,14 +27,14 @@ Privacy, productivity, ad blockers, developer tools, shopping helpers, and acces
 ## Developer tools
 - React Developer Tools — https://github.com/facebook/react/tree/main/packages/react-devtools
 - Web Developer — https://chrispederick.com/work/web-developer/
-- JSONView — https://github.com/callumlocke/jsonview
+- JSONView — https://github.com/callumlocke/jsonview ❌
 - ColorZilla — https://www.colorzilla.com/
 - Wappalyzer — https://www.wappalyzer.com/
-- Wappalyzer (GitHub) — https://github.com/AliasIO/wappalyzer
+- Wappalyzer (GitHub) — https://github.com/AliasIO/wappalyzer ❌
 
 ## Shopping helpers
 - Honey — https://www.joinhoney.com/
-- Honey (Chrome extension) — https://www.joinhoney.com/chrome-extension
+- Honey (Chrome extension) — https://www.joinhoney.com/chrome-extension ❌
 - Keepa — https://keepa.com/
 - Keepa (extension info) — https://keepa.com/#!/
 - Return Dislike — https://returndislike.com/
@@ -42,7 +42,7 @@ Privacy, productivity, ad blockers, developer tools, shopping helpers, and acces
 ## Accessibility
 - Axe DevTools (a11y testing) — https://www.deque.com/axe/
 - Axe DevTools (GitHub) — https://github.com/dequelabs/axe-core
-- User-Agent Switcher and Manager — https://github.com/tonybaloney/chrome-user-agent-switcher
+- User-Agent Switcher and Manager — https://github.com/tonybaloney/chrome-user-agent-switcher ❌
 - WAVE — https://wave.webaim.org/
 - Web Accessibility Evaluation Tool (WAVE) — https://wave.webaim.org/
 

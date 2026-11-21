@@ -43,7 +43,7 @@ Open-source game streaming client using NVIDIA GameStream technology.
 ### 🧩 MeshCentral
 Self-hosted remote management and device control platform.
 
-👉 https://meshcentral.com/info/downloads.html
+👉 https://meshcentral.com/info/downloads.html ❌
 
 ---
 

@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Resource-Hub](https://github.com/MarshMeadow/Resource-Hub)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Resource Hub
 
 All of my curated resource lists in one place. Each folder is a topic — previously these were separate repositories, now merged for easier maintenance.
